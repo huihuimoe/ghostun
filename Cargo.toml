@@ -24,7 +24,7 @@ zerocopy = { version = "0.8", features = ["derive"] }
 [target.'cfg(target_os = "linux")'.dependencies]
 libc = "0.2"
 netlink-sys = "0.9"
-netlink-packet-core = "0.9"
+netlink-packet-core = "1.0"
 netlink-packet-route = "0.34"
 netlink-packet-netfilter = "0.4"
 
